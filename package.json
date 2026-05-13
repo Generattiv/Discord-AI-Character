@@ -1,0 +1,28 @@
+{
+  "name": "discord-ai-character",
+  "version": "1.0.0",
+  "description": "Self-hosted Discord bot template that acts as a Generattiv character. Pair any Discord bot token with any Generattiv character via the chat API.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "generattiv",
+    "character",
+    "ai",
+    "discord.js"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "discord.js": "^14.17.0",
+    "dotenv": "^16.4.0"
+  }
+}
